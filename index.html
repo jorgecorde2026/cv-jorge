@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Fernando Cordero | Especialista Contable</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #1a222c; color: #cbd5e1; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .profile-glow {
+            box-shadow: 0 0 30px rgba(79, 209, 197, 0.3);
+            border: 3px solid #4fd1c5;
+        }
+        .section-title {
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #94a3b8;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+        .text-cyan-glow {
+            color: #4fd1c5;
+            text-shadow: 0 0 10px rgba(79, 209, 197, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full bg-[#1a222c]/90 backdrop-blur-md py-4 z-50 border-b border-white/5">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <span class="text-xl font-bold text-white tracking-tight">Jorge Fernando Cordero</span>
+            <div class="space-x-8 hidden md:flex text-sm font-medium">
+                <a href="#inicio" class="text-cyan-400 border-b-2 border-cyan-400 pb-1">Inicio</a>
+                <a href="#experiencia" class="hover:text-white transition">Trayectoria</a>
+                <a href="#habilidades" class="hover:text-white transition">Habilidades</a>
+                <a href="#educacion" class="hover:text-white transition">Educación</a>
+                <a href="#contacto" class="hover:text-white transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="pt-48 pb-32">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-center gap-12">
+            <div class="relative">
+                <div class="absolute -inset-4 bg-cyan-500/10 rounded-full blur-2xl"></div>
+                <img src="foto-perfil.png" alt="Jorge Fernando Cordero" 
+                     class="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover profile-glow">
+            </div>
+
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-2">Jorge Fernando Cordero</h1>
+                <p class="text-xl text-cyan-400 mb-6 font-medium">Contador & Especialista en Administración Pública</p>
+                <p class="text-slate-400 leading-relaxed mb-8 max-w-lg">
+                    Especialista en administración pública con un alto nivel de compromiso, capacidad para establecer sociedades estratégicas y eficacia en el logro de objetivos.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#contacto" class="bg-[#4fd1c5] hover:bg-[#3dbbb0] text-[#1a222c] px-8 py-3 rounded-md font-bold transition">
+                        Contactar
+                    </a>
+                    <a href="JORGEFERNANDO_CV (2).pdf" download="CV_Jorge_Fernando_Cordero.pdf" class="border border-slate-600 hover:bg-white/5 text-white px-8 py-3 rounded-md font-bold transition flex items-center">
+                        <i class="fas fa-file-download mr-2"></i> Descargar CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 bg-[#161d26] border-y border-white/5">
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-4xl font-bold text-white mb-1">100%</p>
+                <p class="section-title">Promedio EBC</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-1">SAT</p>
+                <p class="section-title">Cumplimiento Fiscal</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-1">+6</p>
+                <p class="section-title">Años de Trayectoria</p>
+            </div>
+            <div>
+                <p class="text-4xl font-bold text-white mb-1">SHCP</p>
+                <p class="section-title">Gestión de Plazas</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title mb-16 text-center text-cyan-400">Historia Laboral</h2>
+            <div class="max-w-4xl mx-auto space-y-10">
+                
+                <div class="glass-card p-8 rounded-2xl">
+                    <span class="text-cyan-400 text-sm font-bold">2024 - Presente</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Supervisor de Procesos / Jefe de Departamento</h3>
+                    <p class="text-slate-500 mb-4 italic">IMSS BIENESTAR</p>
+                    <ul class="text-sm space-y-2 text-slate-400">
+                        <li>• Gestión de solicitudes de liberación y análisis de necesidades de Coordinaciones.</li>
+                        <li>• Validación de plantillas institucionales y resolución de duplicidades.</li>
+                        <li>• Coordinación de altas, bajas y validación de CURP ante RENAPO.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl border-l-4 border-slate-700">
+                    <span class="text-slate-500 text-sm font-bold">2022 - 2024</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Jefe de Departamento</h3>
+                    <p class="text-slate-500 mb-4 italic">INSTITUTO DE SALUD PARA EL BIENESTAR (INSABI)</p>
+                    <ul class="text-sm space-y-2 text-slate-400">
+                        <li>• Revisión y organización de información comprobatoria de gastos.</li>
+                        <li>• Verificación de requisitos fiscales y cumplimiento de convenios estatales.</li>
+                        <li>• Gestión de cartas de instrucción y análisis de convenios de colaboración.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl border-l-4 border-slate-700">
+                    <span class="text-slate-500 text-sm font-bold">2019 - 2022</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Auxiliar Contable</h3>
+                    <p class="text-slate-500 mb-4 italic">MKR SERVICIOS INTEGRALES, S.C.</p>
+                    <ul class="text-sm space-y-2 text-slate-400">
+                        <li>• Registros contables en pólizas de diario, ingresos, egresos y nómina.</li>
+                        <li>• Presentación de declaraciones provisionales, DIOT y anuales ante el SAT.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="py-24 bg-[#161d26]">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title mb-16 text-center">Aptitudes & Competencias</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2"><span class="text-white">Dominio de Excel</span><span class="text-cyan-400">95%</span></div>
+                        <div class="w-full bg-white/5 h-2 rounded-full overflow-hidden"><div class="bg-cyan-400 h-full w-[95%]"></div></div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2"><span class="text-white">Capacidad Analítica</span><span class="text-cyan-400">100%</span></div>
+                        <div class="w-full bg-white/5 h-2 rounded-full overflow-hidden"><div class="bg-cyan-400 h-full w-[100%]"></div></div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-4 glass-card rounded text-center">
+                        <i class="fas fa-check-circle text-cyan-400 mb-2"></i>
+                        <p class="text-xs font-bold uppercase">Honestidad</p>
+                    </div>
+                    <div class="p-4 glass-card rounded text-center">
+                        <i class="fas fa-shield-alt text-cyan-400 mb-2"></i>
+                        <p class="text-xs font-bold uppercase">Discreción</p>
+                    </div>
+                    <div class="p-4 glass-card rounded text-center">
+                        <i class="fas fa-clock text-cyan-400 mb-2"></i>
+                        <p class="text-xs font-bold uppercase">Eficiencia</p>
+                    </div>
+                    <div class="p-4 glass-card rounded text-center">
+                        <i class="fas fa-users text-cyan-400 mb-2"></i>
+                        <p class="text-xs font-bold uppercase">Trabajo en Equipo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="educacion" class="py-24">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="section-title mb-12">Formación Académica</h2>
+            <div class="max-w-2xl mx-auto glass-card p-10 rounded-3xl border-t-4 border-t-cyan-500">
+                <h3 class="text-2xl font-bold text-white mb-2">Licenciatura en Contaduría Pública</h3>
+                <p class="text-cyan-400 font-semibold mb-4 italic">Escuela Bancaria y Comercial, Ciudad de México</p>
+                <div class="inline-block bg-cyan-500/10 text-cyan-400 px-6 py-2 rounded-full text-lg font-bold">
+                    GPA: 100%
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-24 border-t border-white/5 bg-[#0f172a]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-white mb-8">Contacto Profesional</h2>
+            <p class="text-slate-400 mb-12 max-w-lg mx-auto italic">
+                "Deseo contribuir a un equipo motivado y ambicioso donde mi capacidad de análisis y organización aporte valor real".
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 mb-12">
+                <a href="mailto:cordero_george@hotmail.com" class="text-white hover:text-cyan-400 transition text-lg">
+                    <i class="fas fa-envelope text-cyan-400 mr-2"></i> cordero_george@hotmail.com
+                </a>
+                <a href="tel:5538862197" class="text-white hover:text-cyan-400 transition text-lg">
+                    <i class="fas fa-phone text-cyan-400 mr-2"></i> 55 3886 2197
+                </a>
+            </div>
+            <p class="text-xs text-slate-600 uppercase tracking-[0.4em]">
+                Ecatepec, Estado de México
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
